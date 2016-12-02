@@ -17,7 +17,7 @@ Welcome to the pygame_standard wiki!
 ### 4 Add an action button
 
 
-### X run
+### 5 run
 
     window.run()
 
