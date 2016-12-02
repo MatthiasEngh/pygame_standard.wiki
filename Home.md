@@ -8,13 +8,13 @@ Welcome to the pygame_standard wiki!
     window = Window(size)
 
 
-### 2 Add a plotting engine
+### 2 Add the plotting engine
 
 
-### 3 Add some input fields
 
 
-### 4 Add an action button
+### 3 Add the interface screen
+
 
 
 ### 5 Run
