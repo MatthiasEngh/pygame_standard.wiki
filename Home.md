@@ -19,15 +19,18 @@ Welcome to the pygame_standard wiki!
 ### 2 Add the plotting engine
 
 Create a field for containing managed data
+
     plot_data = np.random.random(100)
     data_field_id = "plot_data"
     data_field = ArrayField(data_field_id,plot_data)
 
 Add a response to add function to the field
+
     def data_field_response(*args,**kwargs):
     	return np.random.random(100)
 
 Put everything together
+
     plotting_engine = MatplotlibEngine(screen_id="plot",plot_size=(400,400),data_field=data_field,plot_pos=(100,100))
     plotting_engine.add_response(cb_id,data_field_response,data_field_id)
     window.add_engine(plotting_engine)
