@@ -37,8 +37,18 @@ Put everything together
     window.add_engine(plotting_engine)
 
 
-### 3 Add a Button to activate the response
+### 3 Add an interface with a Button to activate the response
 
+    interface_screen = Screen(screen_id="interface")
+    cb_rect = pygame.Rect((50,50),(100,20))
+    cb_image0 = pygame.Surface(cb_rect.size)
+    cb_image0.fill(GRAY)
+    cb_image1 = cb_image0.copy()
+    cb_image1.fill(WHITE)
+    cb_images = [cb_image0,cb_image1]
+    cb = Button(cb_rect,cb_images,plot_response_id)
+    interface_screen.add_component(cb)
+    window.add_screen(interface_screen)
 
 
 ### 4 Run
