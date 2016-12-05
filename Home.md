@@ -18,7 +18,7 @@ Welcome to the pygame_standard wiki!
 
 ### 2 Add the plotting engine
 
-Create a field for containing managed data
+Create a field containing plot data
 
     plot_data = np.random.random(100)
     data_field_id = "plot_data"
