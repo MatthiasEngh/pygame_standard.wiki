@@ -10,13 +10,13 @@ Welcome to the pygame_standard wiki!
     from pygame_standard.colors import GRAY, WHITE
     import numpy as np
 
-### 8 Create a window
+### 1 Create a window
 
     size = (600,600)
     window = Window(size)
 
 
-### 4 Add the plotting engine
+### 2 Add the plotting engine
 
 Create a field containing plot data
 
@@ -37,11 +37,11 @@ Put everything together
     window.add_engine(plotting_engine)
 
 
-### 7 Add a Button to activate the response
+### 3 Add a Button to activate the response
 
 
 
-### 3 Run
+### 4 Run
 
     window.run()
 
