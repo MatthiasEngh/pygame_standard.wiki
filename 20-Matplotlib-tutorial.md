@@ -67,6 +67,6 @@ Easy peasy lemonsqueezy:
     window.run()
 
 
-Get back to [square one](https://github.com/MatthiasEngh/pygame_standard/wiki)
+Get back to [square one](https://github.com/MatthiasEngh/pygame_standard/wiki/00-O-V-E-R-V-I-E-W)
 
 
