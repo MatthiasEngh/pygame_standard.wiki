@@ -1,6 +1,8 @@
 
 # An example demonstrating a simple slider element
 
+![slider demo](http://i65.tinypic.com/e8wmdu.png)
+
 ## 0 import stuff
 
     from pygame_standard.window import Window
