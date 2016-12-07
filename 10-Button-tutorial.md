@@ -34,9 +34,9 @@ Here broken up in several lines for pedagogic purposes, but easily written as on
     window.run()
 
 
-Would you like to learn how to summon a [slider](https://github.com/MatthiasEngh/pygame_standard/wiki/Slider-tutorial)? 👍 
+Would you like to learn how to summon a [slider](https://github.com/MatthiasEngh/pygame_standard/wiki/11-Slider-tutorial)? 👍 
 
-Or perhaps you would now like to [do something cool](https://github.com/MatthiasEngh/pygame_standard/wiki/Matplotlib-tutorial) with a button? 🎱 
+Or perhaps you would now like to [do something cool](https://github.com/MatthiasEngh/pygame_standard/wiki/20-Matplotlib-tutorial) with a button? 🎱 
 
 You can also get back to [square one](https://github.com/MatthiasEngh/pygame_standard/wiki)
 
