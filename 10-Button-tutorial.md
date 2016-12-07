@@ -38,7 +38,7 @@ Would you like to learn how to summon a [slider](https://github.com/MatthiasEngh
 
 Or perhaps you would now like to [do something cool](https://github.com/MatthiasEngh/pygame_standard/wiki/20-Matplotlib-tutorial) with a button? 🎱 
 
-You can also get back to [square one](https://github.com/MatthiasEngh/pygame_standard/wiki)
+You can also get back to [square one](https://github.com/MatthiasEngh/pygame_standard/wiki/00-O-V-E-R-V-I-E-W)
 
 
 
