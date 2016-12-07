@@ -1,4 +1,4 @@
-Welcome to the pygame_standard wiki!
+
 
 ## Using the package for a scientific interface
 ---
@@ -50,13 +50,9 @@ Create the interface:
 
 Create the Button:
 
-    cb_rect = pygame.Rect((50,50),(100,20))
-    cb_image0 = pygame.Surface(cb_rect.size)
-    cb_image0.fill(GRAY)
-    cb_image1 = cb_image0.copy()
-    cb_image1.fill(WHITE)
-    cb_images = [cb_image0,cb_image1]
-    cb = Button(cb_rect,cb_images,plot_response_id)
+    cb_pos =(50,50)
+    cb_text = "Calculate"
+    cb = Button(cb_pos,cb_text,plot_response_id)
 
 Put everything together:
 
