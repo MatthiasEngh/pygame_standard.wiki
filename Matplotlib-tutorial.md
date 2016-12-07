@@ -67,6 +67,6 @@ Easy peasy lemonsqueezy:
     window.run()
 
 
----![sample image](http://i65.tinypic.com/x1yqv5.png)
+![sample image](http://i65.tinypic.com/x1yqv5.png)
 
 
