@@ -2,6 +2,8 @@
 
 ## Using the package for a scientific interface
 ---
+![sample image](http://i65.tinypic.com/x1yqv5.png)
+---
 ### 0 Import stuff
 
 You'll see why:
@@ -67,6 +69,6 @@ Easy peasy lemonsqueezy:
     window.run()
 
 
-![sample image](http://i65.tinypic.com/x1yqv5.png)
+
 
 
