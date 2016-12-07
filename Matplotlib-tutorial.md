@@ -62,7 +62,7 @@ Put everything together:
 
 ### 4 Run
 
-Easy peasy japaneasy:
+Easy peasy lemonsqueezy:
 
     window.run()
 
