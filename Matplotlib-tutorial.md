@@ -8,11 +8,9 @@
 
 You'll see why:
 
-    import pygame
     from pygame_standard.window import Window
     from pygame_standard.content import Screen, Button
     from pygame_standard.engines import MatplotlibEngine, ArrayField
-    from pygame_standard.colors import GRAY, WHITE
     import numpy as np
 
 ### 1 Create a window
